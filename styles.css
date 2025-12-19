@@ -209,7 +209,7 @@ html {
   .profile-card{ width:100%; flex-direction:row; padding:14px; }
   .profile-photo{ width:140px; height:140px; }
   .photo-ring{ display:none; }
-  .nav-links{ display:none; }
+  
   .container{ margin-top:70px; }
 }
 
@@ -2139,3 +2139,31 @@ body:not(.about-page) .reveal {
   from { transform: scale(1); opacity: 1; }
   to { transform: scale(0); opacity: 0; }
 }
+
+
+/* ===== MOBILE NAV FIX (FINAL) ===== */
+@media (max-width: 768px) {
+
+  .glass-nav {
+    padding: 10px 14px;
+  }
+
+  .brand-name {
+    display: none; /* hide name on small screens */
+  }
+
+  .nav-links {
+    display: flex !important;
+    gap: 14px;
+    flex-wrap: wrap; /* 🔥 THIS IS THE KEY */
+    justify-content: flex-end;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+
+}
+
+
